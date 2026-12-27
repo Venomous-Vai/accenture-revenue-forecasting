@@ -1,0 +1,311 @@
+Section,Quarter,Method,Series,Value
+Line,FY22 Q2,Naive,Actual,15.0467
+Line,FY22 Q3,Naive,Actual,16.1588
+Line,FY22 Q4,Naive,Actual,15.4237
+Line,FY23 Q1,Naive,Actual,15.7478
+Line,FY23 Q2,Naive,Actual,15.8142
+Line,FY23 Q3,Naive,Actual,16.5646
+Line,FY23 Q4,Naive,Actual,15.9852
+Line,FY24 Q1,Naive,Actual,16.2243
+Line,FY24 Q2,Naive,Actual,15.7995
+Line,FY24 Q3,Naive,Actual,16.4668
+Line,FY24 Q4,Naive,Actual,16.4058
+Line,FY25 Q1,Naive,Actual,17.6895
+Line,FY25 Q2,Naive,Actual,16.6593
+Line,FY25 Q3,Naive,Actual,17.7279
+Line,FY25 Q4,Naive,Actual,17.5963
+Line,FY26 Q1,Naive,Actual,18.7421
+Line,FY26 Q2,Naive,Actual,18.0441
+Line,FY26 Q3,Naive,Actual,18.7181
+Line,FY26 Q4,Naive,Actual,18.6791
+Line,FY27 Q1,Naive,Actual,19.4364
+Line,FY22 Q2,Seasonal naive,Actual,15.0467
+Line,FY22 Q3,Seasonal naive,Actual,16.1588
+Line,FY22 Q4,Seasonal naive,Actual,15.4237
+Line,FY23 Q1,Seasonal naive,Actual,15.7478
+Line,FY23 Q2,Seasonal naive,Actual,15.8142
+Line,FY23 Q3,Seasonal naive,Actual,16.5646
+Line,FY23 Q4,Seasonal naive,Actual,15.9852
+Line,FY24 Q1,Seasonal naive,Actual,16.2243
+Line,FY24 Q2,Seasonal naive,Actual,15.7995
+Line,FY24 Q3,Seasonal naive,Actual,16.4668
+Line,FY24 Q4,Seasonal naive,Actual,16.4058
+Line,FY25 Q1,Seasonal naive,Actual,17.6895
+Line,FY25 Q2,Seasonal naive,Actual,16.6593
+Line,FY25 Q3,Seasonal naive,Actual,17.7279
+Line,FY25 Q4,Seasonal naive,Actual,17.5963
+Line,FY26 Q1,Seasonal naive,Actual,18.7421
+Line,FY26 Q2,Seasonal naive,Actual,18.0441
+Line,FY26 Q3,Seasonal naive,Actual,18.7181
+Line,FY26 Q4,Seasonal naive,Actual,18.6791
+Line,FY27 Q1,Seasonal naive,Actual,19.4364
+Line,FY22 Q2,Seasonal naive with growth,Actual,15.0467
+Line,FY22 Q3,Seasonal naive with growth,Actual,16.1588
+Line,FY22 Q4,Seasonal naive with growth,Actual,15.4237
+Line,FY23 Q1,Seasonal naive with growth,Actual,15.7478
+Line,FY23 Q2,Seasonal naive with growth,Actual,15.8142
+Line,FY23 Q3,Seasonal naive with growth,Actual,16.5646
+Line,FY23 Q4,Seasonal naive with growth,Actual,15.9852
+Line,FY24 Q1,Seasonal naive with growth,Actual,16.2243
+Line,FY24 Q2,Seasonal naive with growth,Actual,15.7995
+Line,FY24 Q3,Seasonal naive with growth,Actual,16.4668
+Line,FY24 Q4,Seasonal naive with growth,Actual,16.4058
+Line,FY25 Q1,Seasonal naive with growth,Actual,17.6895
+Line,FY25 Q2,Seasonal naive with growth,Actual,16.6593
+Line,FY25 Q3,Seasonal naive with growth,Actual,17.7279
+Line,FY25 Q4,Seasonal naive with growth,Actual,17.5963
+Line,FY26 Q1,Seasonal naive with growth,Actual,18.7421
+Line,FY26 Q2,Seasonal naive with growth,Actual,18.0441
+Line,FY26 Q3,Seasonal naive with growth,Actual,18.7181
+Line,FY26 Q4,Seasonal naive with growth,Actual,18.6791
+Line,FY27 Q1,Seasonal naive with growth,Actual,19.4364
+Line,FY22 Q2,Linear trend,Actual,15.0467
+Line,FY22 Q3,Linear trend,Actual,16.1588
+Line,FY22 Q4,Linear trend,Actual,15.4237
+Line,FY23 Q1,Linear trend,Actual,15.7478
+Line,FY23 Q2,Linear trend,Actual,15.8142
+Line,FY23 Q3,Linear trend,Actual,16.5646
+Line,FY23 Q4,Linear trend,Actual,15.9852
+Line,FY24 Q1,Linear trend,Actual,16.2243
+Line,FY24 Q2,Linear trend,Actual,15.7995
+Line,FY24 Q3,Linear trend,Actual,16.4668
+Line,FY24 Q4,Linear trend,Actual,16.4058
+Line,FY25 Q1,Linear trend,Actual,17.6895
+Line,FY25 Q2,Linear trend,Actual,16.6593
+Line,FY25 Q3,Linear trend,Actual,17.7279
+Line,FY25 Q4,Linear trend,Actual,17.5963
+Line,FY26 Q1,Linear trend,Actual,18.7421
+Line,FY26 Q2,Linear trend,Actual,18.0441
+Line,FY26 Q3,Linear trend,Actual,18.7181
+Line,FY26 Q4,Linear trend,Actual,18.6791
+Line,FY27 Q1,Linear trend,Actual,19.4364
+Line,FY22 Q2,Holt-Winters,Actual,15.0467
+Line,FY22 Q3,Holt-Winters,Actual,16.1588
+Line,FY22 Q4,Holt-Winters,Actual,15.4237
+Line,FY23 Q1,Holt-Winters,Actual,15.7478
+Line,FY23 Q2,Holt-Winters,Actual,15.8142
+Line,FY23 Q3,Holt-Winters,Actual,16.5646
+Line,FY23 Q4,Holt-Winters,Actual,15.9852
+Line,FY24 Q1,Holt-Winters,Actual,16.2243
+Line,FY24 Q2,Holt-Winters,Actual,15.7995
+Line,FY24 Q3,Holt-Winters,Actual,16.4668
+Line,FY24 Q4,Holt-Winters,Actual,16.4058
+Line,FY25 Q1,Holt-Winters,Actual,17.6895
+Line,FY25 Q2,Holt-Winters,Actual,16.6593
+Line,FY25 Q3,Holt-Winters,Actual,17.7279
+Line,FY25 Q4,Holt-Winters,Actual,17.5963
+Line,FY26 Q1,Holt-Winters,Actual,18.7421
+Line,FY26 Q2,Holt-Winters,Actual,18.0441
+Line,FY26 Q3,Holt-Winters,Actual,18.7181
+Line,FY26 Q4,Holt-Winters,Actual,18.6791
+Line,FY27 Q1,Holt-Winters,Actual,19.4364
+Line,FY22 Q2,Naive,Forecast,14.9652
+Line,FY22 Q3,Naive,Forecast,15.0467
+Line,FY22 Q4,Naive,Forecast,16.1588
+Line,FY23 Q1,Naive,Forecast,15.4237
+Line,FY23 Q2,Naive,Forecast,15.7478
+Line,FY23 Q3,Naive,Forecast,15.8142
+Line,FY23 Q4,Naive,Forecast,16.5646
+Line,FY24 Q1,Naive,Forecast,15.9852
+Line,FY24 Q2,Naive,Forecast,16.2243
+Line,FY24 Q3,Naive,Forecast,15.7995
+Line,FY24 Q4,Naive,Forecast,16.4668
+Line,FY25 Q1,Naive,Forecast,16.4058
+Line,FY25 Q2,Naive,Forecast,17.6895
+Line,FY25 Q3,Naive,Forecast,16.6593
+Line,FY25 Q4,Naive,Forecast,17.7279
+Line,FY26 Q1,Naive,Forecast,17.5963
+Line,FY26 Q2,Naive,Forecast,18.7421
+Line,FY26 Q3,Naive,Forecast,18.0441
+Line,FY26 Q4,Naive,Forecast,18.7181
+Line,FY27 Q1,Naive,Forecast,18.6791
+Line,FY22 Q2,Seasonal naive,Forecast,12.0881
+Line,FY22 Q3,Seasonal naive,Forecast,13.2638
+Line,FY22 Q4,Seasonal naive,Forecast,13.4193
+Line,FY23 Q1,Seasonal naive,Forecast,14.9652
+Line,FY23 Q2,Seasonal naive,Forecast,15.0467
+Line,FY23 Q3,Seasonal naive,Forecast,16.1588
+Line,FY23 Q4,Seasonal naive,Forecast,15.4237
+Line,FY24 Q1,Seasonal naive,Forecast,15.7478
+Line,FY24 Q2,Seasonal naive,Forecast,15.8142
+Line,FY24 Q3,Seasonal naive,Forecast,16.5646
+Line,FY24 Q4,Seasonal naive,Forecast,15.9852
+Line,FY25 Q1,Seasonal naive,Forecast,16.2243
+Line,FY25 Q2,Seasonal naive,Forecast,15.7995
+Line,FY25 Q3,Seasonal naive,Forecast,16.4668
+Line,FY25 Q4,Seasonal naive,Forecast,16.4058
+Line,FY26 Q1,Seasonal naive,Forecast,17.6895
+Line,FY26 Q2,Seasonal naive,Forecast,16.6593
+Line,FY26 Q3,Seasonal naive,Forecast,17.7279
+Line,FY26 Q4,Seasonal naive,Forecast,17.5963
+Line,FY27 Q1,Seasonal naive,Forecast,18.7421
+Line,FY22 Q2,Seasonal naive with growth,Forecast,15.3798
+Line,FY22 Q3,Seasonal naive with growth,Forecast,16.5101
+Line,FY22 Q4,Seasonal naive with growth,Forecast,16.3482
+Line,FY23 Q1,Seasonal naive with growth,Forecast,17.2004
+Line,FY23 Q2,Seasonal naive with growth,Forecast,15.8336
+Line,FY23 Q3,Seasonal naive with growth,Forecast,16.983
+Line,FY23 Q4,Seasonal naive with growth,Forecast,15.811
+Line,FY24 Q1,Seasonal naive with growth,Forecast,16.3211
+Line,FY24 Q2,Seasonal naive with growth,Forecast,16.2927
+Line,FY24 Q3,Seasonal naive with growth,Forecast,16.5492
+Line,FY24 Q4,Seasonal naive with growth,Forecast,15.8909
+Line,FY25 Q1,Seasonal naive with growth,Forecast,16.6512
+Line,FY25 Q2,Seasonal naive with growth,Forecast,17.2264
+Line,FY25 Q3,Seasonal naive with growth,Forecast,17.3629
+Line,FY25 Q4,Seasonal naive with growth,Forecast,17.6622
+Line,FY26 Q1,Seasonal naive with growth,Forecast,18.9731
+Line,FY26 Q2,Seasonal naive with growth,Forecast,17.6506
+Line,FY26 Q3,Seasonal naive with growth,Forecast,19.2015
+Line,FY26 Q4,Seasonal naive with growth,Forecast,18.5792
+Line,FY27 Q1,Seasonal naive with growth,Forecast,19.8955
+Line,FY22 Q2,Linear trend,Forecast,13.1975
+Line,FY22 Q3,Linear trend,Forecast,14.1199
+Line,FY22 Q4,Linear trend,Forecast,14.3522
+Line,FY23 Q1,Linear trend,Forecast,15.3544
+Line,FY23 Q2,Linear trend,Forecast,15.4292
+Line,FY23 Q3,Linear trend,Forecast,16.1955
+Line,FY23 Q4,Linear trend,Forecast,16.0456
+Line,FY24 Q1,Linear trend,Forecast,16.8108
+Line,FY24 Q2,Linear trend,Forecast,16.756
+Line,FY24 Q3,Linear trend,Forecast,17.3655
+Line,FY24 Q4,Linear trend,Forecast,17.0142
+Line,FY25 Q1,Linear trend,Forecast,17.6059
+Line,FY25 Q2,Linear trend,Forecast,17.5731
+Line,FY25 Q3,Linear trend,Forecast,18.1941
+Line,FY25 Q4,Linear trend,Forecast,17.9215
+Line,FY26 Q1,Linear trend,Forecast,18.6135
+Line,FY26 Q2,Linear trend,Forecast,18.4603
+Line,FY26 Q3,Linear trend,Forecast,19.1804
+Line,FY26 Q4,Linear trend,Forecast,18.9251
+Line,FY27 Q1,Linear trend,Forecast,19.6684
+Line,FY22 Q2,Holt-Winters,Forecast,15.7123
+Line,FY22 Q3,Holt-Winters,Forecast,16.0188
+Line,FY22 Q4,Holt-Winters,Forecast,16.4903
+Line,FY23 Q1,Holt-Winters,Forecast,16.2361
+Line,FY23 Q2,Holt-Winters,Forecast,15.3095
+Line,FY23 Q3,Holt-Winters,Forecast,16.4617
+Line,FY23 Q4,Holt-Winters,Forecast,16.3443
+Line,FY24 Q1,Holt-Winters,Forecast,16.4612
+Line,FY24 Q2,Holt-Winters,Forecast,15.9915
+Line,FY24 Q3,Holt-Winters,Forecast,16.2005
+Line,FY24 Q4,Holt-Winters,Forecast,15.9991
+Line,FY25 Q1,Holt-Winters,Forecast,16.979
+Line,FY25 Q2,Holt-Winters,Forecast,17.6474
+Line,FY25 Q3,Holt-Winters,Forecast,17.3717
+Line,FY25 Q4,Holt-Winters,Forecast,17.4979
+Line,FY26 Q1,Holt-Winters,Forecast,18.2711
+Line,FY26 Q2,Holt-Winters,Forecast,18.5769
+Line,FY26 Q3,Holt-Winters,Forecast,18.8007
+Line,FY26 Q4,Holt-Winters,Forecast,18.5013
+Line,FY27 Q1,Holt-Winters,Forecast,19.413
+Quarter error,FY22 Q2,Naive,Error,-0.5419
+Quarter error,FY22 Q3,Naive,Error,-6.8824
+Quarter error,FY22 Q4,Naive,Error,4.7664
+Quarter error,FY23 Q1,Naive,Error,-2.0584
+Quarter error,FY23 Q2,Naive,Error,-0.4196
+Quarter error,FY23 Q3,Naive,Error,-4.5303
+Quarter error,FY23 Q4,Naive,Error,3.6245
+Quarter error,FY24 Q1,Naive,Error,-1.4737
+Quarter error,FY24 Q2,Naive,Error,2.6886
+Quarter error,FY24 Q3,Naive,Error,-4.0525
+Quarter error,FY24 Q4,Naive,Error,0.3719
+Quarter error,FY25 Q1,Naive,Error,-7.257
+Quarter error,FY25 Q2,Naive,Error,6.1842
+Quarter error,FY25 Q3,Naive,Error,-6.0276
+Quarter error,FY25 Q4,Naive,Error,0.7479
+Quarter error,FY26 Q1,Naive,Error,-6.1138
+Quarter error,FY26 Q2,Naive,Error,3.8686
+Quarter error,FY26 Q3,Naive,Error,-3.6012
+Quarter error,FY26 Q4,Naive,Error,0.209
+Quarter error,FY27 Q1,Naive,Error,-3.8962
+Quarter error,FY22 Q2,Seasonal naive,Error,-19.6626
+Quarter error,FY22 Q3,Seasonal naive,Error,-17.916
+Quarter error,FY22 Q4,Seasonal naive,Error,-12.9954
+Quarter error,FY23 Q1,Seasonal naive,Error,-4.9699
+Quarter error,FY23 Q2,Seasonal naive,Error,-4.853
+Quarter error,FY23 Q3,Seasonal naive,Error,-2.4497
+Quarter error,FY23 Q4,Seasonal naive,Error,-3.5129
+Quarter error,FY24 Q1,Seasonal naive,Error,-2.937
+Quarter error,FY24 Q2,Seasonal naive,Error,0.0927
+Quarter error,FY24 Q3,Seasonal naive,Error,0.5937
+Quarter error,FY24 Q4,Seasonal naive,Error,-2.5638
+Quarter error,FY25 Q1,Seasonal naive,Error,-8.2831
+Quarter error,FY25 Q2,Seasonal naive,Error,-5.161
+Quarter error,FY25 Q3,Seasonal naive,Error,-7.1133
+Quarter error,FY25 Q4,Seasonal naive,Error,-6.7653
+Quarter error,FY26 Q1,Seasonal naive,Error,-5.6161
+Quarter error,FY26 Q2,Seasonal naive,Error,-7.6744
+Quarter error,FY26 Q3,Seasonal naive,Error,-5.2904
+Quarter error,FY26 Q4,Seasonal naive,Error,-5.7971
+Quarter error,FY27 Q1,Seasonal naive,Error,-3.572
+Quarter error,FY22 Q2,Seasonal naive with growth,Error,2.2142
+Quarter error,FY22 Q3,Seasonal naive with growth,Error,2.1741
+Quarter error,FY22 Q4,Seasonal naive with growth,Error,5.9945
+Quarter error,FY23 Q1,Seasonal naive with growth,Error,9.2243
+Quarter error,FY23 Q2,Seasonal naive with growth,Error,0.123
+Quarter error,FY23 Q3,Seasonal naive with growth,Error,2.5259
+Quarter error,FY23 Q4,Seasonal naive with growth,Error,-1.0899
+Quarter error,FY24 Q1,Seasonal naive with growth,Error,0.5969
+Quarter error,FY24 Q2,Seasonal naive with growth,Error,3.1213
+Quarter error,FY24 Q3,Seasonal naive with growth,Error,0.5005
+Quarter error,FY24 Q4,Seasonal naive with growth,Error,-3.1389
+Quarter error,FY25 Q1,Seasonal naive with growth,Error,-5.8697
+Quarter error,FY25 Q2,Seasonal naive with growth,Error,3.4041
+Quarter error,FY25 Q3,Seasonal naive with growth,Error,-2.0586
+Quarter error,FY25 Q4,Seasonal naive with growth,Error,0.3747
+Quarter error,FY26 Q1,Seasonal naive with growth,Error,1.2326
+Quarter error,FY26 Q2,Seasonal naive with growth,Error,-2.1807
+Quarter error,FY26 Q3,Seasonal naive with growth,Error,2.5821
+Quarter error,FY26 Q4,Seasonal naive with growth,Error,-0.535
+Quarter error,FY27 Q1,Seasonal naive with growth,Error,2.362
+Quarter error,FY22 Q2,Linear trend,Error,-12.29
+Quarter error,FY22 Q3,Linear trend,Error,-12.6181
+Quarter error,FY22 Q4,Linear trend,Error,-6.9466
+Quarter error,FY23 Q1,Linear trend,Error,-2.4983
+Quarter error,FY23 Q2,Linear trend,Error,-2.4342
+Quarter error,FY23 Q3,Linear trend,Error,-2.2283
+Quarter error,FY23 Q4,Linear trend,Error,0.378
+Quarter error,FY24 Q1,Linear trend,Error,3.6151
+Quarter error,FY24 Q2,Linear trend,Error,6.0538
+Quarter error,FY24 Q3,Linear trend,Error,5.4575
+Quarter error,FY24 Q4,Linear trend,Error,3.7082
+Quarter error,FY25 Q1,Linear trend,Error,-0.4728
+Quarter error,FY25 Q2,Linear trend,Error,5.4851
+Quarter error,FY25 Q3,Linear trend,Error,2.6298
+Quarter error,FY25 Q4,Linear trend,Error,1.8485
+Quarter error,FY26 Q1,Linear trend,Error,-0.6865
+Quarter error,FY26 Q2,Linear trend,Error,2.3066
+Quarter error,FY26 Q3,Linear trend,Error,2.4698
+Quarter error,FY26 Q4,Linear trend,Error,1.317
+Quarter error,FY27 Q1,Linear trend,Error,1.1934
+Quarter error,FY22 Q2,Holt-Winters,Error,4.4239
+Quarter error,FY22 Q3,Holt-Winters,Error,-0.8661
+Quarter error,FY22 Q4,Holt-Winters,Error,6.9159
+Quarter error,FY23 Q1,Holt-Winters,Error,3.101
+Quarter error,FY23 Q2,Holt-Winters,Error,-3.1915
+Quarter error,FY23 Q3,Holt-Winters,Error,-0.6214
+Quarter error,FY23 Q4,Holt-Winters,Error,2.2466
+Quarter error,FY24 Q1,Holt-Winters,Error,1.4603
+Quarter error,FY24 Q2,Holt-Winters,Error,1.215
+Quarter error,FY24 Q3,Holt-Winters,Error,-1.6171
+Quarter error,FY24 Q4,Holt-Winters,Error,-2.479
+Quarter error,FY25 Q1,Holt-Winters,Error,-4.0168
+Quarter error,FY25 Q2,Holt-Winters,Error,5.9314
+Quarter error,FY25 Q3,Holt-Winters,Error,-2.0091
+Quarter error,FY25 Q4,Holt-Winters,Error,-0.5588
+Quarter error,FY26 Q1,Holt-Winters,Error,-2.5132
+Quarter error,FY26 Q2,Holt-Winters,Error,2.9529
+Quarter error,FY26 Q3,Holt-Winters,Error,0.4408
+Quarter error,FY26 Q4,Holt-Winters,Error,-0.9521
+Quarter error,FY27 Q1,Holt-Winters,Error,-0.1205
+Average error,,Seasonal naive with growth,Last 8 quarters,1.8412
+Average error,,Holt-Winters,Last 8 quarters,1.9348
+Average error,,Linear trend,Last 8 quarters,2.2421
+Average error,,Naive,Last 8 quarters,3.8311
+Average error,,Seasonal naive,Last 8 quarters,5.8737
+Average error,,Holt-Winters,Last 20 quarters,2.3817
+Average error,,Seasonal naive with growth,Last 20 quarters,2.5651
+Average error,,Naive,Last 20 quarters,3.4658
+Average error,,Linear trend,Last 20 quarters,3.8319
+Average error,,Seasonal naive,Last 20 quarters,6.391

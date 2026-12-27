@@ -1,0 +1,11 @@
+method,MAE_usd_m,MAPE_pct,bias_usd_m,test
+Seasonal naive with growth,333.1,1.8412,118.5105,Last 8 quarters
+Holt-Winters,341.2796,1.9348,59.5857,Last 8 quarters
+Linear trend,398.7987,2.2421,366.6321,Last 8 quarters
+Naive,693.0933,3.8311,-218.3563,Last 8 quarters
+Seasonal naive,1064.5011,5.8737,-1064.5011,Last 8 quarters
+Holt-Winters,393.503,2.3817,67.7121,Last 20 quarters
+Seasonal naive with growth,428.212,2.5651,169.625,Last 20 quarters
+Naive,593.4899,3.4658,-223.5621,Last 20 quarters
+Linear trend,624.578,3.8319,-7.3602,Last 20 quarters
+Seasonal naive,1068.308,6.391,-1057.0679,Last 20 quarters
