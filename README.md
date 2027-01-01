@@ -6,10 +6,14 @@ An FP&A style project using Accenture's quarterly revenue from Q1 FY18 to Q1 FY2
 
 **Dashboard:** https://public.tableau.com/app/profile/vaibhav.joshi1225/viz/AccentureRevenueForecastingComparison/Accenturerevenueforecastingcomparison
 
+![Dashboard](accenture_dashboard.png)
+
 ## Question
 Which simple method forecasts Accenture's quarterly revenue most accurately?
 
 ## Run in this order
+Install the packages with `pip install -r requirements.txt`, then open the notebooks in Jupyter.
+
 1. `accenture_01_data.ipynb`: loads 37 quarters and checks them against annual totals
 2. `accenture_02_forecasts.ipynb`: forecasts the last 8 quarters with five methods
 3. `accenture_03_accuracy.ipynb`: measures the errors, repeats the test on 20 quarters and forecasts Q2 FY27
